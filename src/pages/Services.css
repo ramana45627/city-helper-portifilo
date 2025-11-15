@@ -1,0 +1,158 @@
+/* ===== City Helper | Services Page Styling ===== */
+
+.services-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+  padding: 5rem 2rem;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Title styling */
+.services-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  
+  margin-bottom: 3rem;
+  text-align: center;
+  letter-spacing: 0.5px;
+  
+}
+
+.services-title span {
+  color: #3b82f6;
+}
+
+/* Centered grid layout */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 2.5rem;
+  width: 100%;
+  max-width: 1800px;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+/* Card style */
+.service-card {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.service-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Icon */
+.service-icon {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+/* Text styles */
+.service-title {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.service-desc {
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* Price badge */
+.service-price {
+  color: #2563eb;
+  font-weight: 700;
+  font-size: 1.1rem;
+  background: #eff6ff;
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border-radius: 9999px;
+  margin-bottom: 1rem;
+}
+
+/* ===== Book Now Button ===== */
+.book-btn {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 9999px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(37, 99, 235, 0.4);
+}
+
+.book-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8, #2563eb);
+  transform: scale(1.07);
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.6);
+}
+
+/* Footer */
+.services-footer {
+  margin-top: 3rem;
+  color: #475569;
+  font-size: 1rem;
+  max-width: 700px;
+  line-height: 1.6;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.services-page {
+  animation: fadeUp 1s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .services-title {
+    font-size: 2rem;
+  }
+
+  .service-card {
+    padding: 1.5rem;
+  }
+
+  .book-btn {
+    font-size: 0.9rem;
+    padding: 0.5rem 1.2rem;
+  }
+
+  .services-grid {
+    gap: 1.8rem;
+    max-width: 100%;
+  }
+}

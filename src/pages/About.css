@@ -1,0 +1,104 @@
+/* About.css */
+
+/* Main section */
+.about-section {
+  background-color: #f9fafb; /* light gray */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  
+  text-align: center;
+  padding: 100px 20px 60px;  /* Increased top padding */
+  background: #f7f7f7;
+}
+
+
+
+/* Title styling */
+.about-section h1 {
+  font-size: 2.5rem; /* default */
+  font-weight: 700;
+  color: #1e40af; /* blue-600 */
+  margin-bottom: 1.5rem;
+}
+
+.about-section h1 span {
+  color: #facc15; /* yellow-400 */
+}
+
+/* Description paragraph */
+.about-section p {
+  color: #4b5563; /* gray-700 */
+  max-width: 60rem; /* ~960px */
+  font-size: 1.125rem; /* 18px */
+  line-height: 1.75rem;
+  margin-bottom: 2.5rem;
+}
+
+/* Cards container */
+.about-section .grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  width: 100%;
+  max-width: 80rem; /* ~1280px */
+}
+
+/* Card styling */
+.about-card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem; /* 2xl */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.about-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.about-card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  
+  margin-bottom: 0.75rem;
+}
+
+.about-card p {
+  color: #4b5563;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+/* Responsive layout */
+@media (min-width: 768px) {
+  .about-section h1 {
+    font-size: 3rem;
+  }
+
+  .about-section p {
+    font-size: 1.25rem;
+    line-height: 1.875rem;
+  }
+
+  .about-section .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-card {
+    padding: 2.5rem;
+  }
+
+  .about-card h2 {
+    font-size: 1.75rem;
+  }
+
+  .about-card p {
+    font-size: 1.125rem;
+  }
+}

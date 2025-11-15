@@ -1,0 +1,135 @@
+/* ===== City Helper | Travel Page ===== */
+
+.travel-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 2rem;
+  text-align: center;
+  box-sizing: border-box;
+  
+  text-align: center;
+  padding: 150px 20px 60px;  /* Increased top padding */
+  background: #f7f7f7;
+}
+
+
+
+/* Title */
+.travel-container h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+/* Center grid for cards */
+.travel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  width: 100%;
+  max-width: 1800px;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+/* Card style */
+.travel-item {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  animation: fadeUp 1s ease;
+}
+
+.travel-item:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Image */
+.travel-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Title */
+.travel-item h3 {
+  font-size: 1.25rem;
+  color: #1f2937;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+/* Description */
+.travel-item p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  padding: 0 1rem;
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+}
+
+/* Price tag */
+.travel-price {
+  font-weight: 600;
+  color: #2563eb;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+/* Button */
+.book-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 2rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.book-btn:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .travel-container h1 {
+    font-size: 2.2rem;
+  }
+
+  .travel-grid {
+    gap: 2rem;
+    max-width: 90%;
+  }
+
+  .book-btn {
+    padding: 0.5rem 1.2rem;
+    font-size: 0.9rem;
+  }
+}
